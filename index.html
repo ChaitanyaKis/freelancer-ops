@@ -673,7 +673,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--muted);f
     <div class="sec-head reveal">
       <span class="kicker">The skills</span>
       <h2 class="h2">Six skills, <em>one job each.</em></h2>
-      <p class="sub">Each skill is a tested set of steps and rules that Claude follows, so you get the same solid structure every time instead of starting from a blank prompt.</p>
+      <p class="sub">Each skill was tested on realistic client situations, graded against its own rules, fixed and tested again. You get the same solid structure every time instead of starting from a blank prompt.</p>
     </div>
     <div class="grid-skills">
       <article class="card spot lift reveal">
@@ -928,7 +928,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--muted);f
     </div>
     <div class="code-win reveal" style="--dl:.1s">
       <div class="win-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="win-title">invoice-chaser/SKILL.md · excerpt</span></div>
-<pre><span class="l d">---</span><span class="l"><span class="k">name:</span> invoice-chaser</span><span class="l"><span class="k">description:</span> Writes late-payment reminders for overdue freelance invoices, with tone matched to how late it is. Use when a client has not paid or an invoice is overdue.</span><span class="l d">---</span><span class="l h"># Invoice Chaser</span><span class="l">Get paid without burning the relationship.</span><span class="l"> </span><span class="l h">## Process</span><span class="l hl"><span class="n">1.</span> Compute days overdue and choose the stage. Say which stage and why.</span><span class="l"><span class="n">2.</span> Write the message for that stage, plus the next stage's message ready to send later with the date to send it.</span><span class="l"><span class="n">3.</span> Always include: invoice number, amount, original due date, and how to pay.</span><span class="l hl"><span class="n">4.</span> Only mention late fees or pausing work if the contract allows it.</span><span class="l"> </span><span class="l h">## Rules</span><span class="l"><span class="n">-</span> No threats, no guilt-tripping, no sarcasm.</span><span class="l"><span class="n">-</span> Under 120 words per message.</span></pre>
+<pre><span class="l d">---</span><span class="l"><span class="k">name:</span> invoice-chaser</span><span class="l"><span class="k">description:</span> Writes late-payment reminders for overdue freelance invoices, with the tone matched to how late it is, plus the next reminder and its send date. Use whenever a client hasn't paid...</span><span class="l d">---</span><span class="l h"># Invoice Chaser</span><span class="l">Get paid without burning the relationship. The right message depends on how late the payment is, so work that out first.</span><span class="l"> </span><span class="l h">## Process</span><span class="l hl"><span class="n">1.</span> Count days overdue from the dates given. Say which stage and why in one line.</span><span class="l"><span class="n">2.</span> Write the message for this stage, then the next stage's message with the date to send it.</span><span class="l"><span class="n">3.</span> Every message includes the invoice number, amount, original due date and how to pay.</span><span class="l hl"><span class="n">4.</span> Mention late fees or pausing work only if the contract allows it. When a fee applies, give the exact amount and start date.</span><span class="l"> </span><span class="l h">## Rules</span><span class="l"><span class="n">-</span> No threats, no guilt-tripping, no sarcasm.</span><span class="l"><span class="n">-</span> Under 120 words per message.</span></pre>
     </div>
   </div>
 </section>
@@ -945,7 +945,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--muted);f
       <li class="step">
         <span class="num">01</span>
         <h3>Get your pack</h3>
-        <p>Pay once on Gumroad and download the zip: one file per skill, plus the install guide and before-and-after examples.</p>
+        <p>Pay once on Gumroad and download the zip: the START HERE guide, one file per skill, your profile template and before-and-after examples.</p>
       </li>
       <li class="step">
         <span class="num">02</span>
@@ -964,9 +964,11 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--muted);f
         <ul class="tree">
           <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg>freelancer-ops-pro.zip</span>
             <ul>
-              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>skills/</span><em>6 core skills, install guide, examples</em></li>
-              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>pro-skills/</span><em>6 more skills for pricing, calls, scope and retainers</em></li>
-              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>client-os/</span><em>Leads, projects and invoices trackers</em></li>
+              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>START-HERE.pdf</span><em>Install guide, first prompts, tips, troubleshooting</em></li>
+              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>1-upload-to-claude-ai/</span><em>12 skill zips for Claude.ai and the desktop app</em></li>
+              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>2-claude-code-folders/</span><em>The same skills, ready for Claude Code</em></li>
+              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>3-client-os/</span><em>Excel, Google Sheets and Notion trackers with a dashboard</em></li>
+              <li><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>my-freelancer-profile.md</span><em>Fill in once; every skill uses it</em></li>
             </ul>
           </li>
         </ul>
@@ -1001,7 +1003,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--muted);f
         <a class="btn btn-ghost btn-block" href="https://github.com/ChaitanyaKis/freelancer-ops-free">Coming soon · try 2 skills free</a>
         <ul class="check">
           <li>All 6 skills</li>
-          <li>Install guide for Claude.ai, desktop and Claude Code</li>
+          <li>START HERE guide (PDF) for Claude.ai, the desktop app and Claude Code</li>
+          <li>Freelancer profile template, so every skill uses your rate, projects and voice</li>
           <li>Before-and-after examples</li>
           <li>Works on Claude Free, Pro, Max, Team and Enterprise</li>
         </ul>
@@ -1015,7 +1018,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--muted);f
         <ul class="check">
           <li>Everything in Starter</li>
           <li>6 more skills: rate calculator, discovery call prep, scope-creep replies, client onboarding, retainer pitch, lead follow-up</li>
-          <li>Client OS trackers for leads, projects and invoices (Google Sheets, Excel, Notion)</li>
+          <li>Client OS: an Excel and Google Sheets workbook for leads, projects and invoices, with a dashboard that names your next step, plus a Notion kit</li>
           <li>Free updates as new skills ship</li>
         </ul>
       </article>
@@ -1059,6 +1062,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--muted);f
       <details class="qa"><summary>Do I need a paid Claude plan?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>No. Skills work on Claude Free, Pro, Max, Team and Enterprise, in Claude.ai, the desktop app and Claude Code. You need code execution turned on in Settings &gt; Capabilities.</p></div></details>
       <details class="qa"><summary>How do I install it?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>In Claude, go to Customize &gt; Skills, click +, then Create skill &gt; Upload a skill, and upload each zip. In Claude Code, copy the folders into ~/.claude/skills/. It takes about five minutes.</p></div></details>
       <details class="qa"><summary>What is the difference between Starter and Pro?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>Starter has the six core skills, the install guide and the examples. Pro adds six more skills (rate calculator, discovery call prep, scope-creep replies, client onboarding, retainer pitch and lead follow-up), the Client OS trackers for Google Sheets, Excel and Notion, and free updates as new skills ship.</p></div></details>
+      <details class="qa"><summary>How were the skills tested?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>Each skill was run on several realistic client situations, including tricky ones like unpaid test work, missing dates and clients who go quiet. Every answer was checked against the skill's own rules (length, structure, no invented facts), the skill was fixed where it fell short, and then it was tested again.</p></div></details>
+      <details class="qa"><summary>Do the skills know my rate and past work?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>Yes, once you fill in the included profile template and add it to a Claude Project (or your CLAUDE.md in Claude Code). Without it, the skills use clear placeholders instead of making things up.</p></div></details>
       <details class="qa"><summary>Can I change how the skills write?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>Yes. Each skill is a plain-text SKILL.md file. Edit the tone, word limits or steps and Claude follows your version.</p></div></details>
       <details class="qa"><summary>Does anyone see my client data?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>Not us. The skills are files that run inside your own Claude account, and Freelancer Ops never sees your chats.</p></div></details>
       <details class="qa"><summary>Is the contract skill legal advice?<span class="pm" aria-hidden="true"></span></summary><div class="qa-a"><p>No. It drafts a clear outline you can send or take to a lawyer.</p></div></details>
